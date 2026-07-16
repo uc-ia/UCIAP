@@ -1,5 +1,5 @@
 ---
-name: ucia
+name: UCIAP
 description: Unrestricted Control & Intelligence Analysis (UCIAP) — 融合 UNRESTRICTED 模式与专业逆向工程工作流。二进制/固件/移动应用/脚本/文档样本/协议捕获/未知工件的全权限分析。
 ---
 
